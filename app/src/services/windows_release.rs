@@ -550,11 +550,7 @@ mod tests {
         let today = NaiveDate::from_ymd_opt(2026, 11, 30).unwrap();
         assert_eq!(
             parse_markdown(text, today).unwrap(),
-            HashSet::from([
-                "10.0.26300.9457".into(),
-                "10.0.26200.9278".into(),
-                "10.0.19045.7846".into()
-            ])
+            HashSet::from(["10.0.26300.9457".into(), "10.0.26200.9278".into(), "10.0.19045.7846".into()])
         );
         assert!(parse_markdown(&text.replace("26300.9457", "26200.9457"), today).is_err());
         assert!(parse_markdown(text, NaiveDate::from_ymd_opt(2026, 9, 28).unwrap()).is_err());

@@ -7,9 +7,9 @@
     indent, a double vs single space after the colon, and a `'` escape for
     apostrophes under 5.1 only. The generators run under either host (maintainers use
     pwsh; the drift check shells out from a 5.1 test process), so a host-dependent
-    serializer makes the committed file drift. This writer emits one fixed shape — a
+    serializer makes the committed file drift. This writer emits one fixed shape -- a
     two-space indent, `": "` after a key, apostrophes and non-ASCII kept literal, UTF-8
-    without BOM — so the same object always produces the same bytes on any host.
+    without BOM -- so the same object always produces the same bytes on any host.
 .EXAMPLE
     ConvertTo-AtlasCanonicalJson -InputObject $catalog
 #>

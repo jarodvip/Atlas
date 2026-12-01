@@ -916,7 +916,7 @@ function Invoke-AtlasToggle {
     # A toggle whose definition names a Windows build range does not apply outside it
     # (for example a Windows 11-only policy on Windows 10). Refuse cleanly before any
     # work, recording, elevation or state prompt, so a launcher run on an unsupported
-    # build does nothing rather than writing values Windows does not honor — and a
+    # build does nothing rather than writing values Windows does not honor -- and a
     # Menu toggle does not put up a picker it will then refuse.
     $buildSkipReason = Get-AtlasToggleBuildSkipReason -Definition $definition `
         -WindowsBuild ([int](Get-AtlasContext).WindowsBuild)
